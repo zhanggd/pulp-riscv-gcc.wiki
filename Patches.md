@@ -1,5 +1,5 @@
-# Patched by Dr. G. Zhang, in AIRC
-# 2018.09.27
+//Patched by Dr. G. Zhang, in AIRC
+//2018.09.27
 
 Env: Ubuntu 18
 
